@@ -1,0 +1,8 @@
+# Build intermediates & runtime debug logs
+*.obj
+*.res
+*.pdb
+*.ilk
+debug.log
+dist/
+mac/synergy_hangul_mac

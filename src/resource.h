@@ -1,0 +1,6 @@
+#ifndef SYNERGY_HANGUL_RESOURCE_H
+#define SYNERGY_HANGUL_RESOURCE_H
+
+#define IDI_APPICON 101
+
+#endif
