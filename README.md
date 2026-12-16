@@ -25,7 +25,7 @@ Synergy나 크롬 리모트(Chrome Remote Desktop)로 맥에서 윈도우로 넘
 ### 사용 및 설치 방법
 
 #### 방법 1. 압축 풀어서 바로 쓰기 (무설치 포터블)
-1. 배포된 `Synergy-Hangul-Fix-v1.2.0-Portable.zip` 압축을 아무 폴더에나 풉니다.
+1. 이 저장소 상단의 초록색 **`<> Code` → `Download ZIP`** 버튼을 눌러 압축을 아무 폴더에나 풉니다.
 2. **`synergy_hangul.exe`** 를 더블클릭해 실행합니다.
 3. 작업 표시줄 오른쪽 시스템 트레이에 **`한 ⇄ A`** 키캡 아이콘이 뜨면 준비 완료!
 4. 이제 맥 키보드의 **오른쪽 Command** 키로 한글 ↔ 영문을 편하게 전환하세요.
@@ -64,7 +64,7 @@ This app tells Windows at the hardware scan-code level: **"Nope, this isn't a Ma
 ### How to Use & Install
 
 #### Option 1. Unzip & Run (Portable Mode)
-1. Extract `Synergy-Hangul-Fix-v1.2.0-Portable.zip` to any folder.
+1. Click the green **`<> Code` → `Download ZIP`** button at the top of this repo and extract it to any folder.
 2. Double-click **`synergy_hangul.exe`**.
 3. Look for the **`한 ⇄ A`** keycap icon in your Windows System Tray—you're ready to go!
 
