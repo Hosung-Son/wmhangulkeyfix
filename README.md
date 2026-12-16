@@ -43,6 +43,8 @@ Synergy나 크롬 리모트(Chrome Remote Desktop)로 맥에서 윈도우로 넘
 출판사라고 책만 만드는 게 아니라 필요하면 직접 C로 유틸리티도 뚝딱 만듭니다.  
 **책을 쓰고 싶은 분은 [argo9.com](https://argo9.com) 홈페이지에 오셔서 MCP 등록하시면 됩니다!**
 
+> 기술적인 동작 원리와 개발 상세 내역은 [docs/DEVELOPMENT.md](docs/DEVELOPMENT.md) 에서 확인하실 수 있습니다.
+
 ---
 
 ## 🇺🇸 English Guide (영문 안내)
